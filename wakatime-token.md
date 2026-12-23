@@ -1,0 +1,1 @@
+reset from https://wakatime.com/oauth not settings
